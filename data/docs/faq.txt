@@ -1,0 +1,31 @@
+FREQUENTLY ASKED QUESTIONS - TechCare Pro
+
+Q: What is TechCare Pro?
+TechCare Pro is a cloud-based customer relationship management (CRM) platform designed for small and medium businesses. It helps teams manage leads, track deals, automate follow-ups, and provide better customer support.
+
+Q: How do I create an account?
+To create an account, visit www.techcarepro.com and click the "Sign Up" button. Enter your name, work email address, and create a password. You will receive a verification email within 2 minutes. Click the link in the email to activate your account.
+
+Q: Is there a free trial available?
+Yes, TechCare Pro offers a 14-day free trial with full access to all features. No credit card is required to start the trial. After 14 days, you can choose a paid plan or your account will automatically downgrade to the free tier.
+
+Q: What is included in the free tier?
+The free tier includes up to 3 users, 500 contacts, basic lead management, and email support. It does not include advanced automation, custom reports, or phone support.
+
+Q: How do I upgrade my plan?
+Log in to your account and go to Settings > Billing > Upgrade Plan. Choose your desired plan and enter your payment details. The upgrade takes effect immediately and you will be charged on a pro-rata basis for the remainder of the billing cycle.
+
+Q: What payment methods do you accept?
+We accept Visa, Mastercard, American Express, PayPal, and bank transfers for annual plans. All payments are processed securely through Stripe.
+
+Q: Can I cancel my subscription anytime?
+Yes, you can cancel your subscription at any time from Settings > Billing > Cancel Subscription. Your account will remain active until the end of the current billing period. We do not offer refunds for partial months.
+
+Q: How do I reset my password?
+Go to the login page at www.techcarepro.com/login and click "Forgot Password". Enter your registered email address and click Submit. You will receive a password reset link within 5 minutes. The link expires after 1 hour.
+
+Q: Is my data secure?
+Yes, TechCare Pro uses 256-bit SSL encryption for all data in transit and AES-256 encryption for data at rest. We are SOC 2 Type II certified and GDPR compliant. Your data is backed up daily and stored in multiple geographic locations.
+
+Q: How do I contact support?
+You can reach our support team via live chat on our website, by email at support@techcarepro.com, or by phone at 1-800-456-7890 between 9am and 6pm EST Monday to Friday. Premium plan users get 24/7 phone support.

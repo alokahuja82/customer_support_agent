@@ -1,0 +1,38 @@
+BILLING AND PAYMENTS GUIDE - TechCare Pro
+
+PRICING PLANS
+
+Starter Plan - $29 per month per user
+Includes: Up to 10 users, 5000 contacts, lead management, email automation, basic reports, email support, 10GB storage.
+
+Professional Plan - $79 per month per user
+Includes: Unlimited users, unlimited contacts, advanced automation, custom reports, API access, priority support, phone support, 100GB storage, custom integrations.
+
+Enterprise Plan - Custom pricing
+Includes: Everything in Professional plus dedicated account manager, custom onboarding, SLA guarantee, unlimited storage, on-premise deployment option, SSO integration.
+
+BILLING CYCLES
+
+Monthly billing: You are charged on the same date each month. For example if you signed up on the 15th, you are billed on the 15th of every month.
+
+Annual billing: Pay for 12 months upfront and get 2 months free. Annual plans can be paid by credit card or bank transfer.
+
+INVOICES AND RECEIPTS
+
+Invoices are automatically generated and sent to your billing email after each payment. You can also download all invoices from Settings > Billing > Invoice History. Invoices are in PDF format and include your company details if you have filled in your billing profile.
+
+FAILED PAYMENTS
+
+If a payment fails, we will retry the charge after 3 days and again after 7 days. You will receive an email notification for each failed attempt. If payment fails after 3 attempts, your account will be downgraded to the free tier. Your data will be preserved for 30 days to allow you to update your payment details and reactivate.
+
+REFUND POLICY
+
+We offer a 7-day money back guarantee for new subscriptions only. If you are not satisfied within the first 7 days of a paid plan, contact support@techcarepro.com for a full refund. After 7 days, we do not offer refunds for monthly plans. Annual plan refunds are evaluated on a case by case basis.
+
+TAXES
+
+Prices shown are exclusive of taxes. Applicable taxes such as VAT or GST are added at checkout based on your billing address. US customers in applicable states will be charged sales tax. Tax exempt organizations should contact billing@techcarepro.com with their tax exemption certificate.
+
+UPGRADING AND DOWNGRADING
+
+When you upgrade mid-cycle, you are charged a pro-rata amount for the remaining days in your billing period. When you downgrade, the change takes effect at the start of your next billing cycle and you will not receive a refund for the current period.

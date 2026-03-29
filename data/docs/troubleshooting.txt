@@ -1,0 +1,41 @@
+TROUBLESHOOTING GUIDE - TechCare Pro
+
+LOGIN ISSUES
+
+Problem: I cannot log in to my account.
+Solution: First check that you are using the correct email address and password. Passwords are case sensitive. If you have forgotten your password, click Forgot Password on the login page. If your account shows as suspended, it may be due to a failed payment - check your billing details. If none of these apply, clear your browser cache and cookies and try again. If the issue persists contact support@techcarepro.com.
+
+Problem: I am not receiving the verification email.
+Solution: Check your spam or junk folder first. Add support@techcarepro.com to your contacts to prevent future emails going to spam. If you still do not receive the email after 10 minutes, go to the login page and click Resend Verification Email. Make sure you are checking the correct email inbox.
+
+Problem: My account is locked.
+Solution: Accounts are locked after 5 consecutive failed login attempts for security. Wait 30 minutes and try again. Alternatively click Forgot Password to reset your credentials immediately. If you believe your account was locked due to suspicious activity contact our security team at security@techcarepro.com.
+
+EMAIL AND NOTIFICATIONS
+
+Problem: I am not receiving email notifications from TechCare Pro.
+Solution: Go to Settings > Notifications and check that email notifications are enabled. Check your spam folder. Add noreply@techcarepro.com to your safe sender list. If you are on a company network, ask your IT team to whitelist the domain techcarepro.com.
+
+Problem: I am receiving too many email notifications.
+Solution: Go to Settings > Notifications > Email Preferences. You can customise which events trigger email notifications. You can also set a daily digest instead of real-time notifications.
+
+PERFORMANCE ISSUES
+
+Problem: TechCare Pro is loading very slowly.
+Solution: Check your internet connection speed. Clear your browser cache and cookies. Try a different browser such as Chrome, Firefox or Edge. Disable browser extensions one by one to identify if an extension is causing slowness. If the issue only happens on one specific page, take a screenshot and contact support with the URL and description.
+
+Problem: I am getting a 503 error or the app is unavailable.
+Solution: Visit status.techcarepro.com to check if there is a known outage. If there is an active incident, our team is already working on it and updates will be posted on the status page. If there is no known incident, wait 5 minutes and try again. If the problem persists contact support immediately.
+
+DATA AND IMPORTS
+
+Problem: My CSV import failed.
+Solution: Check that your CSV file uses UTF-8 encoding. Make sure the column headers match the required format - download our CSV template from Settings > Import > Download Template. Check that there are no empty rows at the top of the file. File size must not exceed 50MB. If your import still fails, contact support with the error message and a sample of your CSV file.
+
+Problem: I accidentally deleted contacts or data.
+Solution: Deleted items are moved to the Recycle Bin and kept for 30 days. Go to Settings > Recycle Bin to restore deleted items. After 30 days deleted data cannot be recovered. For accidental bulk deletions contact support immediately as we may be able to restore from a backup within 24 hours.
+
+INTEGRATIONS
+
+Problem: My Gmail or Outlook integration is not syncing.
+Solution: Go to Settings > Integrations and disconnect then reconnect your email account. Make sure you have granted all required permissions during the OAuth flow. Check that your email provider has not revoked access - this can happen if you recently changed your password. If syncing still fails after reconnecting, contact support with your integration logs which can be downloaded from Settings > Integrations > View Logs.
